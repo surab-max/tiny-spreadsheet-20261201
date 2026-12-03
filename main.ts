@@ -1,6 +1,4 @@
-import{mkdirSync as mk,readdirSync as rd,readFileSync as rf,writeFileSync as wf}from'node:fs';
-const{MAKEFUN_INPUT_DIR:I='/input',MAKEFUN_OUTPUT_DIR:O='/output'}=process.env;
-const e=c=>({c}),V=e('#VALUE!'),D=e('#DIV/0!'),R=e('#REF!'),A=e('#N/A'),U=e('#NUM!');
+import{mkdirSync as mk,readdirSync as rd,readFileSync as rf,writeFileSync as wf}from'node:fs';const{MAKEFUN_INPUT_DIR:I='/input',MAKEFUN_OUTPUT_DIR:O='/output'}=process.env;const e=c=>({c}),V=e('#VALUE!'),D=e('#DIV/0!'),R=e('#REF!'),A=e('#N/A'),U=e('#NUM!');
 const q=v=>v&&v.c;
 const fi=x=>isFinite(x)?x:U;
 const T=/\s*(?:(\d+(?:\.\d+)?)|("(?:[^"]|"")*")|(\$?[A-Z]\$?[1-9]\d{0,2}(?::\$?[A-Z]\$?[1-9]\d{0,2})?)|([A-Za-z_][A-Za-z0-9_.]*)|(<>|<=|>=|[-+*/^&=<>%(),]))/g;
